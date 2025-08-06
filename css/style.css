@@ -1,0 +1,56 @@
+.box{
+    width: 200px;
+    height: 500px;
+    background-color: rgba(42, 40, 40, 0.611);
+    padding: 20px;
+    position: absolute;
+    top: 0;
+    left: -165px;
+}
+
+.box:hover{
+    left: -10px;
+    .tittle{
+        opacity: 0;
+    }
+}
+
+.tittle{
+     font-style: italic;
+    font-size: 30px;
+    color: aliceblue;
+    transform: rotate(90deg);
+    position: absolute;
+    top: 50%;
+    right: -55px;
+}
+
+.link{
+    font-style: italic;
+    font-size: 20px;
+    color: aliceblue;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.link::before{
+    content: "";
+    display: block;
+    width: 10px;
+    height: 10px;
+    background-color: yellow;
+    transform: rotate(45deg);
+}
+
+.link:hover{
+  color: rgb(221, 173, 50);
+}
+
+.list{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+}
